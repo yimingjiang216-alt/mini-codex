@@ -36,6 +36,22 @@ Codex 的核心本质——「模型 ↔ 工具」的执行循环（agent loop�
 - **流式输出**：思考过程与回答逐字流式显示
 - **双后端**：任意 OpenAI 兼容接口 + 本地 Ollama
 
+## 三、OpenAI Codex CLI (`codex-rs`) 源码逐段精读笔记（9 篇）
+
+本项目与源码拆解笔记同步配套，完整收录于 [`docs/source-notes/`](docs/source-notes/)：
+
+| 章节 | 对应源码模块 | 笔记链接 |
+|---|---|---|
+| 00 | 代码树全景与阅读指南 | [`00_代码树与阅读指南.md`](docs/source-notes/00_代码树与阅读指南.md) |
+| 01 | 核心文件职责清单 | [`01_核心文件清单.md`](docs/source-notes/01_核心文件清单.md) |
+| 02 | `turn.rs` 一轮对话主循环 | [`02_turn_rs_一轮对话主循环.md`](docs/source-notes/02_turn_rs_一轮对话主循环.md) |
+| 03 | 工具系统：`mod / registry / router` | [`03_工具系统_mod_registry_router.md`](docs/source-notes/03_工具系统_mod_registry_router.md) |
+| 04 | CLI 入口与沙箱安全审批机制 | [`04_入口与安全.md`](docs/source-notes/04_入口与安全.md) |
+| 05 | `protocol` 核心数据类型词汇表 | [`05_protocol_数据类型词汇表.md`](docs/source-notes/05_protocol_数据类型词汇表.md) |
+| 06 | `config` 配置系统与层级覆盖 | [`06_config_配置系统.md`](docs/source-notes/06_config_配置系统.md) |
+| 07 | `client` 模型流式通信层 | [`07_client_模型通信.md`](docs/source-notes/07_client_模型通信.md) |
+| 08 | `session` 会话生命周期管理 | [`08_session_会话管理.md`](docs/source-notes/08_session_会话管理.md) |
+
 ## 快速开始
 
 ### 环境要求
